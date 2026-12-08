@@ -35,7 +35,6 @@ I'm a Computer Science student who enjoys turning class concepts into working pr
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
-> Add or remove badges at [shields.io](https://shields.io) or [simpleicons.org](https://simpleicons.org).
 
 ---
 
