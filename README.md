@@ -49,16 +49,6 @@ I'm a Computer Science student who enjoys turning class concepts into working pr
 
 ---
 
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AndrewGabes&show_icons=true&theme=default" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndrewGabes&layout=compact" alt="Top languages" />
-</p>
-
----
-
 ## 📫 Let's Connect
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.glorenzandrew@gmail.com)
@@ -67,3 +57,7 @@ I'm a Computer Science student who enjoys turning class concepts into working pr
 <p align="center">
   <sub>Thanks for stopping by! ⭐ Feel free to explore my repositories.</sub>
 </p>
+
+
+
+I LOVE LAUFEY, CLAIRO , BEABADOBEE , FAYE WEBSTER , THE MARIAS , PINK PANTHERESS , BLINK-182 , PARAMORE , WHEATUS , ALL TIME LOW , MY CHEMICAL ROMANCE , FALL OUT BOY , FRANZ KAFKA , JANE AUSTEN , FYODOR DOSTOEVSKY ,
