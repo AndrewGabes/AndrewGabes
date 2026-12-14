@@ -18,7 +18,7 @@ I'm a Computer Science student who enjoys turning class concepts into working pr
 - 🎓 Studying **BS Computer Science** (Section 2A)
 - 🔭 Currently learning: **Data Structures & Algorithms, Java OOP, and AI fundamentals**
 - 🤝 Happy to work on group projects and study together
-- 📫 Reach me at: **glorenzandrew@example.com**
+- 📫 Reach me at: **glorenzandrew@gmail.com**
 
 ---
 
